@@ -1,0 +1,99 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #f0f8ff, #d0e8f2);
+    margin: 0;
+    padding: 20px;
+    color: #2c3e50;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 2.4rem;
+    color: #34495e;
+    margin-bottom: 5px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #6b7c93;
+    margin-bottom: 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease-in-out;
+}
+
+th, td {
+    padding: 18px;
+    vertical-align: top;
+}
+
+th {
+    background: linear-gradient(90deg, #34495e, #2c3e50);
+    color: #fff;
+    text-align: center;
+    font-size: 16px;
+}
+
+td {
+    font-size: 14px;
+    line-height: 1.7;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) td {
+    background-color: #f7fbfc;
+}
+
+tr:hover td {
+    background-color: #e0f0ff;
+    transition: 0.3s;
+}
+
+.caritativa { border-left: 8px solid #3498db; padding-left: 15px; }
+.justicialista { border-left: 8px solid #2ecc71; padding-left: 15px; }
+.liberadora { border-left: 8px solid #e67e22; padding-left: 15px; }
+
+.ods-item {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+    color: #34495e;
+}
+
+.conclusion {
+    margin-top: 50px;
+    padding: 25px;
+    background-color: #fff;
+    border-left: 8px solid #34495e;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.conclusion h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr { display: block; }
+    th { position: sticky; top: 0; }
+    td { border: none; padding: 12px 15px; }
+    tr { margin-bottom: 20px; border-radius: 10px; border-bottom: 3px solid #34495e; }
+}
